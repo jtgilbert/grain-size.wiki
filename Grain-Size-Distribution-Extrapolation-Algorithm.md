@@ -1,8 +1,18 @@
 # Introduction
 
-The grain size tool uses a single or multiple measurements of grain size distribution (e.g., Wolman (1954) pebble count) to extrapolate estimates of D16, D50, and D84 along with an uncertainty range for each to every segment or reach of a drainage network GIS layer. Additionally, the tool produces a .json file where full grain size distribution information is stored for each reach (i.e., the fraction of each size class in the bed).
+The grain size tool uses a single or multiple measurements of grain size distribution (e.g., Wolman (1954) pebble count) to extrapolate estimates of D16, D50, and D84 along with an uncertainty range for each to every segment or reach of a drainage network GIS layer. Additionally, the tool produces a .json file where full grain size distribution information is stored for each reach (i.e., the fraction of each size class in the bed). The steps are outlined below, followed by a more in-depth description of each.
 
-# Algorithm
+# Algorithm Steps
+
+1. Calculate D16, D50 and D84 and their uncertainty from grain size distribution measurements.
+2. Find Dmax for measurements and parameterize a linear equation or scalar for estimating Dmax.
+3. Find the flow depth required to transport the D16, D50, and D84 at measurement reaches.
+4. Find hydraulic geometry coefficients associated with the critical depths.
+5. Extrapolate critical depths to each drainage network segment based on parameterized hydraulic geometry relationship.
+6. Estimate D16, D50, D84 at each segment using the Shields equation and the Gilbert (2022) method for estimate critical Shields stress. Estimate Dmax using the relationship developed in step 2.
+7. Take the square root of the measurement data to normalize the original distributions and fit normal distribution parameters for each measurement. Take the average of each for the final parameters.
+8. For each drainage network segment, fit new normal distribution parameters using the parameters from the measurement reaches as a starting point. These parameters are adjusted until the error between D16, D50, and D84 found from generating a new distribution is minimized compared against the actual D16, D50, and D84 values attributed to the segment in step 6.
+9. Generate a distribution using the solved parameters, remove fractions finer than sand and coarser than the predicted Dmax for the segment. Calculate the fraction of the resulting distribution within each half-phi size interval and store the data in the output .json file.
 
 ## Calculating D16, D50, and D84 for measurements and quantifying uncertainty
 
@@ -14,16 +24,7 @@ for each measurement, the Dmax (i.e., the largest grain size measured) is also r
 
 
 
-# STEPS
-1. Calculate D16, D50 and D84 and their uncertainty from grain size distribution measurements.
-2. Find Dmax for measurements and parameterize a linear equation or scalar for estimating Dmax.
-3. Find the flow depth required to transport the D16, D50, and D84 at measurement reaches.
-4. Find hydraulic geometry coefficients associated with the critical depths.
-5. Extrapolate critical depths to each drainage network segment based on parameterized hydraulic geometry relationship.
-6. Estimate D16, D50, D84 at each segment using the Shields equation and the Gilbert (2022) method for estimate critical Shields stress. Estimate Dmax using the relationship developed in step 2.
-7. Take the square root of the measurement data to normalize the original distributions and fit normal distribution parameters for each measurement. Take the average of each for the final parameters.
-8. For each drainage network segment, fit new normal distribution parameters using the parameters from the measurement reaches as a starting point. These parameters are adjusted until the error between D16, D50, and D84 found from generating a new distribution is minimized compared against the actual D16, D50, and D84 values attributed to the segment in step 6.
-9. Generate a distribution using the solved parameters, remove fractions finer than sand and coarser than the predicted Dmax for the segment. Calculate the fraction of the resulting distribution within each half-phi size interval and store the data in the output .json file.
+
 
 
 
