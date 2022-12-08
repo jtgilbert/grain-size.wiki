@@ -21,9 +21,12 @@ For each measurement, the data is bootstrapped with replacement 100 times. For e
 ## D max
 
 for each measurement, the $D_{max}$ (i.e., the largest grain size measured) is also recorded in order to parameterize a function for estimating $D_{max}$ at each reach. If there is more than one measurement, a linear equation relating reach slope to $D_{max}$ is parameterized,
+
 $D_{max} =\alpha S + \beta$
+
  which can then be used at each segment. If there is a single measurement, The $D_{max}$ is divided by the $D_{84}$ value to record a factor by which $D_{84}$ can be multiplied to estimate $D_{max}$, 
-$f = \frac{D_{max}}{D_{84}}
+
+$f = \frac{D_{max}}{D_{84}}$
 
 ## Critical Depth
 
