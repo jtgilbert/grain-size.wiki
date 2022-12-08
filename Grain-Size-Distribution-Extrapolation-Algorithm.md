@@ -30,7 +30,7 @@ $f = \frac{D_{max}}{D_{84}}$
 
 ## Critical Depth
 
-For each measurement reach, after the D16, D50, and D84 are calculated the depth required to mobilize each of these sizes (critical depth) is estimated using the Gilbert (2022) method for calculating critical Shields stress, along with the Shields function. Critical Shields stress for a given grain size is calculated as 
+For each measurement reach, after the $D_{16}$, $D_{50}$, and $D_{84}$ are calculated the depth required to mobilize each of these sizes (critical depth) is estimated using the Gilbert (2022) method for calculating critical Shields stress, along with the Shields function. Critical Shields stress for a given grain size is calculated as 
 
 $\tau_{c,i}^* = a\left ( \frac{D_{i}}{D_{50}} \right )^{-0.68}$ 
 
@@ -40,7 +40,15 @@ $a = 0.025$ if $\frac{D_{84}}{D_{50}} \leq 2$
 
 $a = 0.087\ln \left ( \frac{D_{84}}{D_{50}} \right )^{-0.034}$ if $2 < \frac{D_{84}}{D_{50}} < 3.5$
 
-$a = 0.073$ if $\frac{D_{84}}{D_{50}} \gec 3.5$
+$a = 0.073$ if $\frac{D_{84}}{D_{50}} \geq 3.5$
+
+The critical Shields number is given by the function 
+
+$\tau^* = \frac{\tau}{\left ( \rho_{s} - \rho \right)}gD$
+
+and shear stress ($\tau$) is estimated using the depth-slope product (which assumes steady uniform flow)
+
+$\tau = \rho g h S$
 
 
 
