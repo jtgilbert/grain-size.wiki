@@ -24,8 +24,7 @@ for each measurement, the Dmax (i.e., the largest grain size measured) is also r
 
 ## Critical Depth
 
-For each measurement reach, after the D16, D50, and D84 are calculated the depth required to mobilize each of these sizes (critical depth) is estimated using the Gilbert (2022) method for calculating critical Shields stress, along with the Shields function. Critical Shields stress for a given grain size is calculated as 
-$a\left ( \frac{D_{i}}{D_{50}} \right )^{-0.68} 
+For each measurement reach, after the D16, D50, and D84 are calculated the depth required to mobilize each of these sizes (critical depth) is estimated using the Gilbert (2022) method for calculating critical Shields stress, along with the Shields function. Critical Shields stress for a given grain size is calculated as $\a\left ( \frac{D_{i}}{D_{50}} \right )^{-0.68} 
 
 
 
