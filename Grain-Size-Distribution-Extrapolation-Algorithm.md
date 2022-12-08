@@ -46,12 +46,24 @@ The critical Shields number is given by the function
 
 $\tau^* = \frac{\tau}{\left ( \rho_{s} - \rho \right)gD}$
 
-and shear stress ($\tau$) is estimated using the depth-slope product (which assumes steady uniform flow)
+where $\tau$ is boundary shear stress, typically estimated using the depth-slope product (which assumes steady uniform flow). $g$ is acceleration due to gravity, $\rho_{s}$ is the density of sediment, and $\rho$ is the density of water.
 
 $\tau = \rho g h S$
 
-$\tau$ can be solved for by multiplying the denominator of the Shields function by $\tau^*$, and critical depth can then be estimated by rearranging the depth slope product,
+where $h$ is average flow depth and $S$ is reach slope. $\tau$ can be solved for by multiplying the denominator of the Shields function by $\tau^*$, and critical depth can then be estimated by rearranging the depth slope product,
 
 $h_{c} = \frac{\tau_{c}}{\rho g S}$ 
+
+## Hydraulic Geometry Coefficients
+
+In order to extrapolate critical depth values to each drainage network segment, coefficients for hydraulic geometry coefficients are parameterized. Hydraulic geometry equations scale channel geometry with contributing drainage area. Typically an exponent of 0.4 is used for depth:
+
+$h = \alpha A^0.4$
+
+Where $A$ is contributing drainage area. If there is a single grain size measurement, $\alpha$ is simply solved for that reach and used for every other drainage network segment. If there are multiple measurements, a function is parameterized to vary $\alpha$ with $S$, under the assumption that at steeper slopes, flow accelerates and depth is thus relatively more shallow for a given $A$. This function is a negative power function (i.e., increases in slope result in a non-linear decrease in depth)
+
+$\alpha = a S^b$
+
+
 
 Wolman, M. G. (1954). A method of sampling coarse river‐bed material. EOS, Transactions American Geophysical Union, 35(6), 951-956.
