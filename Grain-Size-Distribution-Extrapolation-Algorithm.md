@@ -44,12 +44,14 @@ $a = 0.073$ if $\frac{D_{84}}{D_{50}} \geq 3.5$
 
 The critical Shields number is given by the function 
 
-$\tau^* = \frac{\tau}{\left ( \rho_{s} - \rho \right)}gD$
+$\tau^* = \frac{\tau}{\left ( \rho_{s} - \rho \right)gD}$
 
 and shear stress ($\tau$) is estimated using the depth-slope product (which assumes steady uniform flow)
 
 $\tau = \rho g h S$
 
+$\tau$ can be solved for by multiplying the denominator of the Shields function by $\tau^*$, and critical depth can then be estimated by rearranging the depth slope product,
 
+$h_{c} = \frac{\tau_{c}}{\rho g S}$ 
 
 Wolman, M. G. (1954). A method of sampling coarse river‐bed material. EOS, Transactions American Geophysical Union, 35(6), 951-956.
