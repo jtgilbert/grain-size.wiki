@@ -58,7 +58,7 @@ $h_{c} = \frac{\tau_{c}}{\rho g S}$
 
 In order to extrapolate critical depth values to each drainage network segment, coefficients for hydraulic geometry coefficients are parameterized. Hydraulic geometry equations scale channel geometry with contributing drainage area. Typically an exponent of 0.4 is used for depth:
 
-$h = \alpha A^0.4$
+$h = \alpha A^{0.4}$
 
 Where $A$ is contributing drainage area. If there is a single grain size measurement, $\alpha$ is simply solved for that reach and used for every other drainage network segment. If there are multiple measurements, a function is parameterized to vary $\alpha$ with $S$, under the assumption that at steeper slopes, flow accelerates and depth is thus relatively more shallow for a given $A$. This function is a negative power function (i.e., increases in slope result in a non-linear decrease in depth)
 
