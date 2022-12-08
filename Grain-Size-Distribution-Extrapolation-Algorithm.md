@@ -36,11 +36,11 @@ $\tau_{c,i}^* = a\left ( \frac{D_{i}}{D_{50}} \right )^{-0.68}$
 
 where the coefficient a varies as a function of relative bed roughness,
 
-$a = 0.025$ if $\frac{D_{84}}{D_{50}} <= 2$ 
+$a = 0.025$ if $\frac{D_{84}}{D_{50}} \leq 2$ 
 
 $a = 0.087\ln \left ( \frac{D_{84}}{D_{50}} \right )^{-0.034}$ if $2 < \frac{D_{84}}{D_{50}} < 3.5$
 
-$a = 0.073$ if $\frac{D_{84}}{D_{50}} >= 3.5$
+$a = 0.073$ if $\frac{D_{84}}{D_{50}} \gec 3.5$
 
 
 
