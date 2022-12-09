@@ -56,7 +56,7 @@ $h_{c} = \frac{\tau_{c}}{\rho g S}$
 
 ## Hydraulic Geometry Coefficients
 
-In order to extrapolate critical depth values to each drainage network segment, coefficients for hydraulic geometry coefficients are parameterized. Hydraulic geometry equations scale channel geometry with contributing drainage area. Typically an exponent of 0.4 is used for depth:
+In order to extrapolate critical depth values to each drainage network segment, coefficients for hydraulic geometry coefficients are parameterized. Hydraulic geometry equations scale channel geometry with contributing drainage area (Leopold & Maddock, 1953). Typically an exponent of 0.4 is used for depth:
 
 $h = \alpha A^{0.4}$
 
@@ -64,6 +64,17 @@ Where $A$ is contributing drainage area. If there is a single grain size measure
 
 $\alpha = a S^b$
 
+## Estimating Grain Size
 
+After the function for calculating the coefficient in the depth hydraulic geometry formula is developed, critical depth for $D_{16}$, $D_{50}$, and $D_{84}$ is estimated for each reach, based on the reach's contributing drainage area. Shear stress at that depth is calculated using the depth slope product with the critical depth, and then the Shields formula is rearranged to solve for $D$. 
+
+$D_{i} = \frac{\tau_{c, i}}{\left ( \rho_{s} - \rho \right)g\tau_{c, i}^*}$ 
+
+where the subscript, _i_ represents the grain size percentile (i.e., 16, 50, 84).
+
+
+## References
+
+Leopold, L. B., & Maddock, T. (1953). The hydraulic geometry of stream channels and some physiographic implications (Vol. 252). US Government Printing Office.
 
 Wolman, M. G. (1954). A method of sampling coarse river‐bed material. EOS, Transactions American Geophysical Union, 35(6), 951-956.
