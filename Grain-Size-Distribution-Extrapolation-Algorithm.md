@@ -72,8 +72,20 @@ $D_{i} = \frac{\tau_{c, i}}{\left ( \rho_{s} - \rho \right)g\tau_{c, i}^*}$
 
 where the subscript, _i_ represents the grain size percentile (i.e., 16, 50, 84).
 
+The relationship developed for $D_{max}$ (i.e., predicting it as a function of slope or a factor of $D_{84}$ is then used to estimate $D_{max}$ at each reach.
 
-## References
+## Estimating Full Grain Size Distributions
+
+For each grain size measurement, the data is converted by taking the square root of all measurements, then tested for normality. Typically, in coarse bedded, mountain streams grain size distributions are positively skewed, with a few high values from large boulders causing the skew (). The mean and standard deviation of the distributions is then computed. If there is more than one measurement, the mean of means, and standard deviations is taken.
+
+For each network segment, a distribution is generated using the mean and standard deviation parameters from the measurement data. In an optimization process, those parameters are then varied until the error between $D_{16}$, $D_{50}$, and $D_{84}$ from a distribution generated from the new parameters and the values of $D_{16}$, $D_{50}$, and $D_{84}$ predicted for the segment previously is minimized. These optimized parameters are used to generate a final distribution, which is transformed back (by squaring it). Values finer than sand are removed, since these finer fractions readily move through mountain rivers and generally don't appear in the bed except in specific depositional zones. Additionally, any values coarser than the predicted $D_{max}$ for the reach are removed from the distribution. From the remaining values, the fraction within each half-phi size interval is then calculated and the values stored in a .json file where the format of the data is:
+
+{
+    
+}
+
+
+### References
 
 Leopold, L. B., & Maddock, T. (1953). The hydraulic geometry of stream channels and some physiographic implications (Vol. 252). US Government Printing Office.
 
